@@ -12,7 +12,8 @@ import {
 import { useNavigate } from 'react-router-dom'
 const tabs = [
     {
-        key: '/month',
+        // key: '/month',
+        key: '/',
         title: '月度账单',
         icon: <BillOutline />,
     },
